@@ -90,7 +90,7 @@ terverifikasi.
 </p>
 
 <div class="secret">
-silp etanod bew rikolbmem gnay tabajep haubes halada uka
+ssilp etanod bew rikolbmem gnay tabajep haubes halada uka. 
 </div>
 
 <p>
